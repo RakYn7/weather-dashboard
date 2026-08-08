@@ -1,16 +1,37 @@
-# React + Vite
+# 🌤️ Estación Meteorológica - Weather Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Aplicación web interactiva desarrollada con **React** y **Vite** que consume datos en tiempo real desde una base de datos PostgreSQL en **Supabase**. Permite visualizar lecturas de sensores meteorológicos (Temperatura, Humedad e ID de Sensor) mediante tarjetas informativas y un historial detallado de mediciones.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🔗 Enlaces del Proyecto
 
-## React Compiler
+* **Repositorio en GitHub:** [https://github.com/RakYn7/weather-dashboard](https://github.com/RakYn7/weather-dashboard)
+* **Servidor Local (Desarrollo):** `http://localhost:5173/`
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the Oxlint configuration
+## 🛠️ Tecnologías Utilizadas
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+* **Frontend:** React, JavaScript (ES6+), HTML5, CSS3.
+* **Build Tool:** Vite.
+* **Backend / Base de Datos:** Supabase (PostgreSQL, REST API).
+* **Control de Versiones:** Git & GitHub.
+
+---
+
+## 🚀 Características Principales
+
+* **Tarjetas Dinámicas:** Muestran los datos más recientes capturados por la estación meteorológica.
+* **Historial de Lecturas:** Tabla ordenada cronológicamente con más de 100 registros almacenados.
+* **Seguridad:** Gestión de variables de entorno (`.env.local`) y políticas de acceso a nivel de fila (RLS) en la base de datos.
+* **Diseño Responsivo:** Interfaz clara y legible para cualquier dispositivo.
+
+---
+
+## 💻 Instrucciones de Instalación y Ejecución
+
+1. **Clonar el repositorio:**
+   ```bash
+   git clone [https://github.com/RakYn7/weather-dashboard.git](https://github.com/RakYn7/weather-dashboard.git)
+   cd weather-dashboard
