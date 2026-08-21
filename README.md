@@ -1,4 +1,4 @@
-# 🌤️ Estación Meteorológica - Weather Dashboard
+# 🌤️ Estación Meteorológica - Weather Dashboard.
 
 Aplicación web interactiva desarrollada con **React** y **Vite** que consume datos en tiempo real desde una base de datos PostgreSQL en **Supabase**. Permite visualizar lecturas de sensores meteorológicos (Temperatura, Humedad e ID de Sensor) mediante tarjetas informativas y un historial detallado de mediciones.
 
